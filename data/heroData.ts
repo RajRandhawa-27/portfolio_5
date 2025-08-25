@@ -1,6 +1,6 @@
 export const heroData = {
   isRequired: true,
-  name: "Elon Musk",
+  name: "John Doe",
   title: "CREATIVE",
   subtitle: "DEVELOPER",
   description:
